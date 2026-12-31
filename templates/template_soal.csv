@@ -1,0 +1,13 @@
+id_soal,jenjang,level,tipe_soal,pertanyaan,url_gambar,opsi_a,opsi_b,opsi_c,opsi_d,opsi_e,kunci_jawaban,bobot,status,pembahasan
+SD1-001,SD/MI,1,PG,"Hasil dari $245 + 155 - 120$ adalah $\dots$",,"260","270","280","290",,C,1,AKTIF,"$245 + 155 = 400$, lalu $400 - 120 = 280$."
+SD1-002,SD/MI,1,PG,"Pecahan yang senilai dengan $\frac{3}{4}$ adalah $\dots$",,"$\frac{6}{10}$","$\frac{9}{12}$","$\frac{12}{15}$","$\frac{15}{16}$",,B,1,AKTIF,"Kalikan pembilang dan penyebut dengan $3$: $\frac{3\times 3}{4\times 3}=\frac{9}{12}$."
+SD2-001,SD/MI,2,PG,"Sebuah segitiga memiliki alas $12\text{ cm}$ dan tinggi $9\text{ cm}$. Luas segitiga tersebut adalah $\dots$",,"$48\text{ cm}^2$","$54\text{ cm}^2$","$60\text{ cm}^2$","$108\text{ cm}^2$",,B,1,AKTIF,"$L = \frac{1}{2} \times 12 \times 9 = 54\text{ cm}^2$."
+SD2-002,SD/MI,2,ISIAN,"Tentukan nilai dari $2^3 + 4^2 = \dots$",,,,,,,24,1,AKTIF,"$8 + 16 = 24$."
+SD3-001,SD/MI,3,PG,"KPK dan FPB dari $18$ dan $24$ berturut-turut adalah $\dots$",,"$72$ dan $6$","$48$ dan $6$","$72$ dan $3$","$36$ dan $6$",,A,1,AKTIF,"$18 = 2 \times 3^2$, $24 = 2^3 \times 3$, sehingga KPK $= 72$ dan FPB $= 6$."
+SD3-002,SD/MI,3,PG,"Rata-rata dari data $7, 8, 6, 9, 10$ adalah $\dots$",,"7,5","8","8,2","8,5",,B,1,AKTIF,"$\bar{x} = \frac{7+8+6+9+10}{5} = \frac{40}{5} = 8$."
+SMP1-001,SMP/MTs,1,PG,"Himpunan penyelesaian dari $4x - 5 = 19$ adalah $\dots$",,"$x = 4$","$x = 5$","$x = 6$","$x = 7$",,C,1,AKTIF,"$4x = 24 \implies x = 6$."
+SMP1-002,SMP/MTs,1,PG,"Hasil dari $\frac{2}{3} + \frac{5}{6} - \frac{1}{2}$ adalah $\dots$",,"$\frac{1}{2}$","$\frac{2}{3}$","$1$","$\frac{4}{3}$",,C,1,AKTIF,"$\frac{4+5-3}{6} = \frac{6}{6} = 1$."
+SMP2-001,SMP/MTs,2,PG,"Persamaan garis yang melalui titik $(0, 3)$ dan memiliki gradien $m = 2$ adalah $\dots$",,"$y = 2x + 3$","$y = 3x + 2$","$y = 2x - 3$","$y = -2x + 3$",,A,1,AKTIF,"Gunakan $y = mx + c$, sehingga $y = 2x + 3$."
+SMP2-002,SMP/MTs,2,PG,"Panjang sisi miring segitiga siku-siku dengan sisi siku-siku $6\text{ cm}$ dan $8\text{ cm}$ adalah $\dots$",,"$9\text{ cm}$","$10\text{ cm}$","$11\text{ cm}$","$12\text{ cm}$",,B,1,AKTIF,"$c = \sqrt{6^2 + 8^2} = \sqrt{100} = 10\text{ cm}$."
+SMP3-001,SMP/MTs,3,PG,"Jika $x_1$ dan $x_2$ adalah akar-akar dari $x^2 - 7x + 12 = 0$, maka nilai $x_1 + x_2$ adalah $\dots$",,"$-7$","$7$","$12$","$-12$",,B,1,AKTIF,"Jumlah akar $= -\frac{b}{a} = -\frac{-7}{1} = 7$."
+SMP3-002,SMP/MTs,3,ISIAN,"Nilai dari $\sqrt{169} + 2^4 - 5$ adalah $\dots$",,,,,,,24,1,AKTIF,"$13 + 16 - 5 = 24$."

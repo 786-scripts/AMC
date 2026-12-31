@@ -1,0 +1,7 @@
+id_peserta,username,password,nama_lengkap,asal_sekolah,jenjang,level,status_aktif
+P001,sd1001,123456,Aulia Rahma,SDN 1 Nusantara,SD/MI,1,YA
+P002,sd2001,123456,Rizky Aditya,MI Al-Hidayah,SD/MI,2,YA
+P003,sd3001,123456,Nadia Putri,SDN 2 Merdeka,SD/MI,3,YA
+P004,smp1001,123456,Bima Pratama,SMPN 1 Nusantara,SMP/MTs,1,YA
+P005,smp2001,123456,Citra Dewi,MTs Negeri 1,SMP/MTs,2,YA
+P006,smp3001,123456,Fajar Nugroho,SMPN 2 Harapan,SMP/MTs,3,YA
