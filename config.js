@@ -10,7 +10,7 @@
  */
 window.CBT_CONFIG = {
   // URL Web App Google Apps Script (/exec)
-  API_URL: "https://script.google.com/macros/s/GANTI_DENGAN_DEPLOYMENT_ID_ANDA/exec",
+  API_URL: "https://script.google.com/macros/s/AKfycbx4mCqOxzVssa5pNKVD7k0fCYL8df7_8s6DkRtIzsawc3SDk_OZFtw1Q-Z9Q3in1-N5/exec",
 
   // Identitas cadangan (akan otomatis ditimpa oleh pengaturan dari sheet PENGATURAN)
   DEFAULT_APP_NAME: "Ujian Matematika CBT",
